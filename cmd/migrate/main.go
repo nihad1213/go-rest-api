@@ -9,7 +9,7 @@ import (
 	"github.com/golang-migrate/migrate/v4/database/sqlite"
 	"github.com/golang-migrate/migrate/v4/source/file"
 
-	_ "modernc.org/sqlite" // SQLite driver
+	_ "modernc.org/sqlite"
 )
 
 func main() {

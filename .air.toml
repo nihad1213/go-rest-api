@@ -1,0 +1,29 @@
+# Config file for Air
+
+# Root directory of your project
+root = "."
+tmp_dir = "tmp"
+
+[build]
+# The command that builds your Go app
+cmd = "go build -o ./tmp/main ."
+bin = "tmp/main"
+full_bin = ""
+include_ext = ["go", "tpl", "tmpl", "html"]
+exclude_dir = ["tmp", "vendor", "node_modules"]
+
+# Delay after changes before restarting
+delay = 1000
+
+# Run cmd after building
+[log]
+time = true
+
+[color]
+main = "cyan"
+watcher = "yellow"
+build = "green"
+runner = "blue"
+
+[misc]
+clean_on_exit = true
